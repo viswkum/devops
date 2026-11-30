@@ -8,7 +8,8 @@ pipeline {
         }
         stage("rename") {
             steps {
-                sh 'mv SBI SBI-NEWBANK'
+                sh '''mv SBI SBI-NEWBANK
+                mv hdfc HDFC-HEBBAL-BRANCH'''
             }
         }
     }
